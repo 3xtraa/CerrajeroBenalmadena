@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cerrajero Benalmádena 24h | Llegamos en 20 minutos</title>
+<meta name="description" content="Cerrajero urgente en Benalmádena, servicio 24 horas los 365 días. Apertura de puertas, cambio de bombín, cerraduras de seguridad. Llama: 936 942 508">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#14161A;
+    --night-2:#1D2027;
+    --steel:#2A2E37;
+    --amber:#FFB020;
+    --amber-deep:#E8940A;
+    --alert:#FF5A3C;
+    --paper:#F4F1EA;
+    --mist:#9BA3AE;
+    --line: rgba(255,255,255,0.09);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--night);
+    color:var(--paper);
+    font-family:'Archivo', sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:74px;
+  }
+  h1,h2,h3{
+    font-family:'Archivo Black', sans-serif;
+    color:var(--paper);
+    line-height:1.05;
+    letter-spacing:-0.01em;
+    text-transform:none;
+  }
+  .mono{font-family:'Roboto Mono', monospace;}
+  a{color:inherit;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
+  img{max-width:100%; display:block;}
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{ background:var(--night-2); border-bottom:1px solid var(--line); font-size:13.5px;}
+  .topbar .wrap{ display:flex; align-items:center; justify-content:space-between; padding:10px 24px; gap:12px;}
+  .topbar .brand{ font-family:'Archivo Black', sans-serif; font-size:16px; letter-spacing:-0.01em;}
+  .topbar .brand span{color:var(--amber);}
+  .topbar .status{
+    display:flex; align-items:center; gap:7px; color:#7CFFA0; font-weight:600; font-size:12.5px;
+  }
+  .topbar .status .dot{width:7px; height:7px; border-radius:50%; background:#3FE07A; box-shadow:0 0 0 3px rgba(63,224,122,0.2);}
+  .topbar .phone{
+    display:flex; align-items:center; gap:8px; text-decoration:none; color:var(--night);
+    background:var(--amber); font-weight:800; padding:8px 16px; border-radius:8px; white-space:nowrap;
+  }
+  .topbar .phone svg{width:15px; height:15px;}
+
+  /* ---------- HERO ---------- */
+  .hero{ padding:52px 0 44px; position:relative; overflow:hidden;
+    background:
+      radial-gradient(600px 400px at 85% 10%, rgba(255,176,32,0.10), transparent 60%),
+      var(--night);
+  }
+  .hero .wrap{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:52px; align-items:center;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em;
+    color:var(--alert); background:rgba(255,90,60,0.12);
+    padding:7px 12px; border-radius:6px; margin-bottom:20px;
+  }
+  .eyebrow::before{content:"●"; font-size:7px; animation:blink 1.4s infinite;}
+  @keyframes blink{ 0%,100%{opacity:1;} 50%{opacity:.3;} }
+  .hero h1{ font-size:clamp(32px, 4.4vw, 52px); max-width:12ch;}
+  .hero h1 .hi{color:var(--amber);}
+  .hero p.lead{ margin-top:20px; font-size:17.5px; color:var(--mist); max-width:44ch;}
+  .hero-ctas{ margin-top:30px; display:flex; align-items:center; gap:16px; flex-wrap:wrap;}
+  .btn-call{
+    display:inline-flex; align-items:center; gap:12px;
+    background:var(--amber); color:var(--night);
+    font-weight:800; font-size:19px; padding:17px 26px; border-radius:10px;
+    text-decoration:none; box-shadow:0 12px 26px -8px rgba(255,176,32,0.45);
+    transition:transform .15s ease;
+  }
+  .btn-call:hover{ transform:translateY(-2px); }
+  .btn-call svg{width:22px; height:22px; flex:none;}
+  .btn-call .sub{ display:block; font-weight:600; font-size:12px; opacity:0.75;}
+  .trust-mini{ font-size:13px; color:var(--mist); display:flex; align-items:center; gap:8px;}
+  .trust-mini svg{width:16px; height:16px; color:#3FE07A; flex:none;}
+
+  .btn-whatsapp{
+    display:inline-flex; align-items:center; gap:10px;
+    background:#25D366; color:#fff;
+    font-weight:700; font-size:15px; padding:12px 20px; border-radius:10px;
+    text-decoration:none; box-shadow:0 10px 20px -8px rgba(37,211,102,0.4);
+    transition:transform .15s ease;
+  }
+  .btn-whatsapp:hover{ transform:translateY(-2px); }
+  .btn-whatsapp svg{width:18px; height:18px; flex:none;}
+  .cta-col{ display:flex; flex-direction:column; gap:12px; align-items:flex-start;}
+
+  /* signature element: response time gauge */
+  .gauge-card{
+    background:var(--night-2); border:1px solid var(--line); border-radius:18px;
+    padding:30px 28px; position:relative;
+  }
+  .gauge-top{display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;}
+  .gauge-top .label{font-size:12px; text-transform:uppercase; letter-spacing:0.08em; color:var(--mist); font-weight:700;}
+  .gauge-wrap{ display:flex; align-items:center; justify-content:center; gap:24px; padding:10px 0 6px;}
+  .gauge{ position:relative; width:168px; height:168px;}
+  .gauge svg{transform:rotate(-90deg);}
+  .gauge-num{
+    position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+  .gauge-num b{font-family:'Archivo Black', sans-serif; font-size:40px; color:var(--amber); line-height:1;}
+  .gauge-num span{font-size:11px; color:var(--mist); text-transform:uppercase; letter-spacing:0.06em; margin-top:2px;}
+  .gauge-side{font-size:13.5px; color:var(--mist);}
+  .gauge-side ul{list-style:none; display:flex; flex-direction:column; gap:10px;}
+  .gauge-side li{display:flex; align-items:center; gap:8px;}
+  .gauge-side li svg{width:15px; height:15px; color:#3FE07A; flex:none;}
+  .zone-tag{
+    margin-top:18px; text-align:center; font-size:12.5px; color:var(--mist);
+    border-top:1px dashed var(--line); padding-top:14px;
+  }
+  .zone-tag b{color:var(--paper);}
+
+  /* ---------- TRUSTBAR ---------- */
+  .trustbar{ background:var(--steel); padding:20px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .trustbar .wrap{ display:flex; flex-wrap:wrap; gap:26px; justify-content:space-between; align-items:center;}
+  .trustbar .stat b{font-family:'Archivo Black', sans-serif; font-size:24px; color:var(--amber); display:block;}
+  .trustbar .stat span{font-size:12px; color:var(--mist);}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:64px 0;}
+  .section-head{max-width:640px; margin-bottom:38px;}
+  .section-head .eyebrow{margin-bottom:14px;}
+  .section-head h2{font-size:clamp(24px,3vw,34px);}
+  .section-head p{color:var(--mist); margin-top:14px; font-size:15.5px;}
+
+  .grid-4{display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
+  .card{ background:var(--night-2); border:1px solid var(--line); border-radius:14px; padding:22px 20px;}
+  .card .icon{ width:40px; height:40px; border-radius:9px; background:rgba(255,176,32,0.12);
+    display:flex; align-items:center; justify-content:center; margin-bottom:14px;}
+  .card .icon svg{width:20px; height:20px; color:var(--amber);}
+  .card h3{font-family:'Archivo', sans-serif; font-weight:800; font-size:15.5px; margin-bottom:6px; color:var(--paper);}
+  .card p{font-size:13.5px; color:var(--mist);}
+
+  /* price table */
+  .price-table{ background:var(--night-2); border:1px solid var(--line); border-radius:16px; overflow:hidden;}
+  .price-row{ display:flex; justify-content:space-between; align-items:center; padding:18px 24px; border-bottom:1px solid var(--line);}
+  .price-row:last-child{border-bottom:none;}
+  .price-row .name{font-size:15px; font-weight:600;}
+  .price-row .desc{font-size:13px; color:var(--mist); margin-top:2px;}
+  .price-row .amt{font-family:'Roboto Mono', monospace; font-weight:700; font-size:17px; color:var(--amber); white-space:nowrap;}
+  .price-note{ padding:14px 24px; font-size:12.5px; color:var(--mist); background:rgba(255,255,255,0.02);}
+
+  /* process */
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:20px;}
+  .step .num{
+    width:40px; height:40px; border-radius:9px; background:var(--amber); color:var(--night);
+    display:flex; align-items:center; justify-content:center; font-family:'Archivo Black', sans-serif; font-size:17px;
+    margin-bottom:14px;
+  }
+  .step h3{font-family:'Archivo', sans-serif; font-weight:800; font-size:15.5px; margin-bottom:6px;}
+  .step p{font-size:13.5px; color:var(--mist);}
+
+  /* mid CTA */
+  .cta-strip{
+    background:linear-gradient(135deg, #201A0D, var(--night-2));
+    border:1px solid rgba(255,176,32,0.25);
+    border-radius:18px; padding:38px 34px;
+    display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;
+  }
+  .cta-strip h3{font-size:24px; max-width:22ch; color:var(--paper);}
+  .cta-strip p{color:var(--mist); margin-top:8px; font-size:14.5px;}
+
+  /* zones */
+  .zones{display:flex; flex-wrap:wrap; gap:10px;}
+  .zone-chip{
+    font-size:13px; color:var(--mist); background:var(--night-2); border:1px solid var(--line);
+    padding:8px 14px; border-radius:99px;
+  }
+
+  /* faq */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item summary{
+    list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center;
+    padding:20px 0; font-weight:700; font-size:16px; color:var(--paper);
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+"; font-size:22px; color:var(--amber); font-weight:400; transition:transform .2s ease;}
+  .faq-item[open] summary::after{transform:rotate(45deg);}
+  .faq-item p{padding-bottom:20px; color:var(--mist); font-size:14.5px; max-width:70ch;}
+
+  /* footer */
+  footer{background:var(--night-2); border-top:1px solid var(--line); padding:40px 0 26px;}
+  footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px; align-items:flex-start;}
+  footer .brand{font-family:'Archivo Black', sans-serif; font-size:19px; margin-bottom:8px;}
+  footer .brand span{color:var(--amber);}
+  footer .col p, footer .col a{font-size:14px; color:var(--mist); text-decoration:none;}
+  footer .col a:hover{color:var(--paper);}
+  footer .bottom{ margin-top:30px; padding-top:18px; border-top:1px solid var(--line); font-size:12px; color:#5f6670; text-align:center;}
+
+  /* sticky mobile call bar */
+  .sticky-call{
+    position:fixed; bottom:0; left:0; right:0; z-index:50; display:flex;
+    box-shadow:0 -8px 20px -8px rgba(0,0,0,0.5);
+  }
+  .sticky-call a{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:8px;
+    padding:16px 10px; text-decoration:none; font-weight:800; font-size:15px;
+  }
+  .sticky-call .call-part{ background:var(--amber); color:var(--night); }
+  .sticky-call .wa-part{ background:#25D366; color:#fff; }
+  .sticky-call svg{width:19px; height:19px; flex:none;}
+
+  @media(max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .grid-4{grid-template-columns:1fr 1fr;}
+    .steps{grid-template-columns:1fr 1fr;}
+    .trustbar .wrap{justify-content:space-around;}
+    .cta-strip{flex-direction:column; align-items:flex-start;}
+    footer .wrap{flex-direction:column;}
+  }
+  @media(max-width:520px){
+    .grid-4{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+  }
+  @media(prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important;} }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">Cerrajero<span>Benalmádena</span> 24h</div>
+    <div class="status"><span class="dot"></span>Servicio activo ahora</div>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <a class="phone" href="https://wa.me/34644415819" target="_blank" rel="noopener" style="background:#25D366; color:#fff;">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.75 13.4L3 21l3.7-1.24A8.9 8.9 0 0 0 12.05 21a8.94 8.94 0 0 0 5.55-15.68zM12.05 19.3a7.3 7.3 0 0 1-3.83-1.07l-.28-.17-2.6.87.85-2.56-.18-.28a7.4 7.4 0 1 1 6.04 3.21zm4.05-5.5c-.22-.11-1.3-.64-1.5-.71s-.35-.11-.5.11-.57.71-.7.86-.26.17-.48.06a6.06 6.06 0 0 1-1.78-1.1 6.7 6.7 0 0 1-1.23-1.53c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.06-.11-.5-1.2-.68-1.64s-.36-.37-.5-.38h-.43a.82.82 0 0 0-.6.28 2.5 2.5 0 0 0-.78 1.86 4.36 4.36 0 0 0 .91 2.3 9.9 9.9 0 0 0 3.8 3.36c.53.23.94.36 1.26.46a3 3 0 0 0 1.4.09 2.3 2.3 0 0 0 1.5-1.06 1.9 1.9 0 0 0 .13-1.06c-.06-.1-.2-.16-.42-.27z"/></svg>
+        WhatsApp
+      </a>
+      <a class="phone" href="tel:+34936942508">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        936 942 508
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Puerta cerrada, coche bloqueado, cerradura rota</span>
+      <h1>Cerrajero en Benalmádena <span class="hi">en 20 minutos</span></h1>
+      <p class="lead">Servicio de urgencia 24 horas, los 365 días del año. Precio cerrado por teléfono antes de venir, sin sorpresas al llegar.</p>
+      <div class="hero-ctas">
+        <div class="cta-col">
+          <a class="btn-call" href="tel:+34936942508">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Llamar ahora: 936 942 508<span class="sub">Atendemos el teléfono 24 horas, todos los días</span></span>
+          </a>
+          <a class="btn-whatsapp" href="https://wa.me/34644415819" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.75 13.4L3 21l3.7-1.24A8.9 8.9 0 0 0 12.05 21a8.94 8.94 0 0 0 5.55-15.68zM12.05 19.3a7.3 7.3 0 0 1-3.83-1.07l-.28-.17-2.6.87.85-2.56-.18-.28a7.4 7.4 0 1 1 6.04 3.21zm4.05-5.5c-.22-.11-1.3-.64-1.5-.71s-.35-.11-.5.11-.57.71-.7.86-.26.17-.48.06a6.06 6.06 0 0 1-1.78-1.1 6.7 6.7 0 0 1-1.23-1.53c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.06-.11-.5-1.2-.68-1.64s-.36-.37-.5-.38h-.43a.82.82 0 0 0-.6.28 2.5 2.5 0 0 0-.78 1.86 4.36 4.36 0 0 0 .91 2.3 9.9 9.9 0 0 0 3.8 3.36c.53.23.94.36 1.26.46a3 3 0 0 0 1.4.09 2.3 2.3 0 0 0 1.5-1.06 1.9 1.9 0 0 0 .13-1.06c-.06-.1-.2-.16-.42-.27z"/></svg>
+            Escríbenos por WhatsApp
+          </a>
+          <div class="trust-mini">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Presupuesto por teléfono, sin compromiso
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gauge-card">
+      <div class="gauge-top">
+        <span class="label">Tiempo de llegada</span>
+        <span class="label mono" style="color:#3FE07A;">EN RUTA</span>
+      </div>
+      <div class="gauge-wrap">
+        <div class="gauge">
+          <svg width="168" height="168" viewBox="0 0 168 168">
+            <circle cx="84" cy="84" r="72" fill="none" stroke="#2A2E37" stroke-width="14"/>
+            <circle cx="84" cy="84" r="72" fill="none" stroke="#FFB020" stroke-width="14"
+              stroke-linecap="round" stroke-dasharray="452" stroke-dashoffset="145"/>
+          </svg>
+          <div class="gauge-num"><b>20</b><span>minutos aprox.</span></div>
+        </div>
+        <div class="gauge-side">
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Furgoneta equipada cerca de ti</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Sin apertura destructiva salvo necesidad</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Factura y garantía del trabajo</li>
+          </ul>
+        </div>
+      </div>
+      <div class="zone-tag">Cobertura ahora en <b>Arroyo de la Miel, Benalmádena Costa y Benalmádena Pueblo</b></div>
+    </div>
+  </div>
+</header>
+
+<!-- TRUSTBAR -->
+<div class="trustbar">
+  <div class="wrap">
+    <div class="stat"><b>24h</b><span>los 365 días del año</span></div>
+    <div class="stat"><b>~20 min</b><span>tiempo medio de llegada</span></div>
+    <div class="stat"><b>+3.000</b><span>aperturas realizadas</span></div>
+    <div class="stat"><b>0 €</b><span>desplazamiento incluido</span></div>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Servicios</span>
+      <h2>Lo resolvemos al momento</h2>
+      <p>Vamos equipados para el 90% de los casos sin necesidad de romper nada. Dinos qué ha pasado y te decimos el precio antes de salir.</p>
+    </div>
+    <div class="grid-4">
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3>Apertura de puertas</h3>
+        <p>Casa, piso, comunidad o negocio. Sin daños en la cerradura en la mayoría de casos.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Llaves perdidas o rotas</h3>
+        <p>Extracción de llave partida y duplicado en el momento si es posible.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 6l5-3 5 3"/></svg></div>
+        <h3>Coche cerrado con llaves dentro</h3>
+        <p>Apertura de vehículo sin dañar la carrocería, la mayoría de marcas y modelos.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h.01M15 9h.01M9 15h.01M15 15h.01"/></svg></div>
+        <h3>Cambio de bombín y seguridad</h3>
+        <p>Instalación de cerraduras de alta seguridad tras un robo o para reforzar tu puerta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section id="precios">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Precio cerrado</span>
+      <h2>Sabrás el precio antes de que lleguemos</h2>
+      <p>Precios orientativos en horario diurno. Por teléfono te confirmamos el importe exacto según tu caso, sin recargos ocultos.</p>
+    </div>
+    <div class="price-table">
+      <div class="price-row">
+        <div><div class="name">Apertura de puerta (casa o piso)</div><div class="desc">Sin daños, cerraduras estándar</div></div>
+        <div class="amt">desde 59 €</div>
+      </div>
+      <div class="price-row">
+        <div><div class="name">Apertura de coche</div><div class="desc">Mayoría de marcas y modelos</div></div>
+        <div class="amt">desde 49 €</div>
+      </div>
+      <div class="price-row">
+        <div><div class="name">Cambio de bombín</div><div class="desc">Bombín estándar incluido</div></div>
+        <div class="amt">desde 79 €</div>
+      </div>
+      <div class="price-row">
+        <div><div class="name">Urgencia nocturna (23h–7h)</div><div class="desc">Suplemento nocturno aplicado</div></div>
+        <div class="amt">consultar</div>
+      </div>
+      <div class="price-note">Precio final confirmado por teléfono antes de la visita. Sin coste si no se realiza el trabajo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>De la llamada a la puerta abierta</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Llamas</h3><p>Nos cuentas qué ha pasado y dónde estás.</p></div>
+      <div class="step"><div class="num">2</div><h3>Presupuesto al momento</h3><p>Te damos el precio cerrado por teléfono.</p></div>
+      <div class="step"><div class="num">3</div><h3>Vamos para allá</h3><p>Furgoneta equipada, en camino en minutos.</p></div>
+      <div class="step"><div class="num">4</div><h3>Problema resuelto</h3><p>Trabajo con factura y garantía.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MID CTA -->
+<section>
+  <div class="wrap">
+    <div class="cta-strip">
+      <div>
+        <h3>¿Estás en la puerta ahora mismo?</h3>
+        <p>Llama y dinos tu ubicación exacta en Benalmádena. Salimos en el momento.</p>
+      </div>
+      <div class="cta-col">
+        <a class="btn-call" href="tel:+34936942508">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          936 942 508
+        </a>
+        <a class="btn-whatsapp" href="https://wa.me/34644415819" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.75 13.4L3 21l3.7-1.24A8.9 8.9 0 0 0 12.05 21a8.94 8.94 0 0 0 5.55-15.68zM12.05 19.3a7.3 7.3 0 0 1-3.83-1.07l-.28-.17-2.6.87.85-2.56-.18-.28a7.4 7.4 0 1 1 6.04 3.21zm4.05-5.5c-.22-.11-1.3-.64-1.5-.71s-.35-.11-.5.11-.57.71-.7.86-.26.17-.48.06a6.06 6.06 0 0 1-1.78-1.1 6.7 6.7 0 0 1-1.23-1.53c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.06-.11-.5-1.2-.68-1.64s-.36-.37-.5-.38h-.43a.82.82 0 0 0-.6.28 2.5 2.5 0 0 0-.78 1.86 4.36 4.36 0 0 0 .91 2.3 9.9 9.9 0 0 0 3.8 3.36c.53.23.94.36 1.26.46a3 3 0 0 0 1.4.09 2.3 2.3 0 0 0 1.5-1.06 1.9 1.9 0 0 0 .13-1.06c-.06-.1-.2-.16-.42-.27z"/></svg>
+          Escríbenos por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONAS -->
+<section id="zonas">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Zona de servicio</span>
+      <h2>Cubrimos todo Benalmádena</h2>
+    </div>
+    <div class="zones">
+      <span class="zone-chip">Arroyo de la Miel</span>
+      <span class="zone-chip">Benalmádena Pueblo</span>
+      <span class="zone-chip">Benalmádena Costa</span>
+      <span class="zone-chip">Puerto Marina</span>
+      <span class="zone-chip">Torremuelle</span>
+      <span class="zone-chip">Carvajal</span>
+      <span class="zone-chip">Santangelo</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Dudas frecuentes</span>
+      <h2>Antes de llamar</h2>
+    </div>
+    <div>
+      <details class="faq-item" open>
+        <summary>¿Cuánto tardáis realmente en llegar?</summary>
+        <p>El tiempo medio en Benalmádena es de unos 20 minutos, dependiendo del tráfico y la zona exacta. Por teléfono te damos una estimación real según dónde estés.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Me confirmáis el precio antes de que vengáis?</summary>
+        <p>Sí, siempre. Te decimos el precio cerrado por teléfono según lo que nos cuentes. Si al llegar hay algo distinto a lo hablado, te lo explicamos antes de tocar nada.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Rompéis la cerradura para entrar?</summary>
+        <p>No, salvo que sea imprescindible. La mayoría de aperturas se hacen sin dañar la cerradura ni la puerta, con técnicas de apertura profesional.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Trabajáis de noche y festivos?</summary>
+        <p>Sí, el servicio es 24 horas, los 365 días del año, incluidos fines de semana y festivos. En horario nocturno aplicamos un suplemento que te indicamos antes de venir.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="col">
+      <div class="brand">Cerrajero<span>Benalmádena</span> 24h</div>
+      <p>Servicio de cerrajería urgente en Benalmádena y alrededores.</p>
+    </div>
+    <div class="col">
+      <p style="color:#fff; font-weight:700; margin-bottom:8px;">Contacto</p>
+      <p><a href="tel:+34936942508">📞 936 942 508</a></p>
+      <p><a href="https://wa.me/34644415819" target="_blank" rel="noopener">💬 WhatsApp: 644 415 819</a></p>
+      <p>Benalmádena y área metropolitana</p>
+      <p>Servicio 24 horas, los 365 días del año</p>
+    </div>
+  </div>
+  <div class="bottom">© 2026 Cerrajero Benalmádena 24h. Todos los derechos reservados.</div>
+</footer>
+
+<!-- STICKY MOBILE CALL + WHATSAPP BAR -->
+<div class="sticky-call">
+  <a class="call-part" href="tel:+34936942508">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Llamar
+  </a>
+  <a class="wa-part" href="https://wa.me/34644415819" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.05 4a8.94 8.94 0 0 0-7.75 13.4L3 21l3.7-1.24A8.9 8.9 0 0 0 12.05 21a8.94 8.94 0 0 0 5.55-15.68zM12.05 19.3a7.3 7.3 0 0 1-3.83-1.07l-.28-.17-2.6.87.85-2.56-.18-.28a7.4 7.4 0 1 1 6.04 3.21zm4.05-5.5c-.22-.11-1.3-.64-1.5-.71s-.35-.11-.5.11-.57.71-.7.86-.26.17-.48.06a6.06 6.06 0 0 1-1.78-1.1 6.7 6.7 0 0 1-1.23-1.53c-.13-.22 0-.34.1-.45s.22-.26.33-.39a1.5 1.5 0 0 0 .22-.37.4.4 0 0 0 0-.39c-.06-.11-.5-1.2-.68-1.64s-.36-.37-.5-.38h-.43a.82.82 0 0 0-.6.28 2.5 2.5 0 0 0-.78 1.86 4.36 4.36 0 0 0 .91 2.3 9.9 9.9 0 0 0 3.8 3.36c.53.23.94.36 1.26.46a3 3 0 0 0 1.4.09 2.3 2.3 0 0 0 1.5-1.06 1.9 1.9 0 0 0 .13-1.06c-.06-.1-.2-.16-.42-.27z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+</body>
+</html>
